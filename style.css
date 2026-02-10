@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    max-width: 500px;
+    border: 2px rgb(69, 73, 121) solid;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(69, 73, 121);
+    font-weight: 600;
+}
+.current {
+    padding: 10px;
+    background-color: rgb(218, 228, 237);
+}
+.middle {
+    text-align: center;
+}
+.bottom {
+    display: flex;
+    justify-content: space-between;
+}
+.row {
+    padding: 10px;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    border-bottom: 2px rgb(69, 73, 121) solid;
+}
+.center{
+    text-align: center;
+}
